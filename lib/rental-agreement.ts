@@ -191,14 +191,14 @@ export function buildRentalAgreementSnapshot({
       lines: [
         `Estimated Start Date: ${formatDateTime(formData.startDate, formData.startTime)}`,
         `Estimated End Date: ${formatDateTime(formData.endDate, formData.endTime)}`,
-        "The term begins at vehicle pickup and continues until the vehicle is returned to Owner and all Agreement terms have been completed by both Parties. If Client returns the rental vehicle before the rental week is complete, Client remains responsible for the full weekly payment. A refundable security deposit of $50 is due at initial pickup. Weekly payment is due by 5:00 PM, or a $50 late fee will apply.",
+        "The term begins at vehicle pickup and continues until the vehicle is returned to Owner and all Agreement terms have been completed by both Parties. If Client returns the rental vehicle before the rental week is complete, Client remains responsible for the full weekly payment. A refundable security deposit of $100 is due at initial pickup. Weekly payment is due by 5:00 PM, or a $50 late fee will apply.",
       ],
     },
     {
       title: "2. Rental Fees",
       lines: [
         `Weekly Rate: ${selectedRatePrice ? `$${selectedRatePrice} per week` : "To be selected"}`,
-        "Security Deposit: $50",
+        "Security Deposit: $100",
         `Delivery Fee: $${selectedVehicle?.deliveryFee ?? 0}`,
         `Weekly payments are due by: 5:00 PM on ${formData.paymentDueDay} each week.`,
         "Late fee is $50 per day. On Day 2, the car may be repossessed.",
@@ -214,7 +214,7 @@ export function buildRentalAgreementSnapshot({
     {
       title: "3. Deposit",
       lines: [
-        "A deposit fee of $50 is required at the initial meeting for the rental vehicle. This deposit is fully refundable provided that the vehicle is returned in the same condition, no smoke or odor is present, no missed payment requires repossession, the vehicle is not excessively dirty, and the key is not misplaced.",
+        "A deposit fee of $100 is required at the initial meeting for the rental vehicle. This deposit is fully refundable provided that the vehicle is returned in the same condition, no smoke or odor is present, no missed payment requires repossession, the vehicle is not excessively dirty, and the key is not misplaced.",
       ],
     },
     {
@@ -297,7 +297,7 @@ export function buildRentalAgreementSnapshot({
     {
       title: "14. Security Deposit",
       lines: [
-        "Renter must provide a security deposit of $50. Owner may place a hold on a credit card instead. The deposit may be used toward damage repairs, smoking violations, late returns, and mechanical or physical damage.",
+        "Renter must provide a security deposit of $100. Owner may place a hold on a credit card instead. The deposit may be used toward damage repairs, smoking violations, late returns, and mechanical or physical damage.",
         "If damages exceed the deposit amount, Renter is responsible for the remaining balance. No exceptions.",
       ],
     },

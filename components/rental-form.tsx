@@ -1110,7 +1110,7 @@ const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
                     <p><strong>Estimated Start Date:</strong> {formatDateTime(formData.startDate, formData.startTime)}</p>
                     <p><strong>Estimated End Date:</strong> {formatDateTime(formData.endDate, formData.endTime)}</p>
                     <p className="mt-2 text-muted-foreground">
-                      The term begins at vehicle pickup and continues until the vehicle is returned to Owner and all Agreement terms have been completed by both Parties. If Client returns the rental vehicle before the rental week is complete, Client remains responsible for the full weekly payment. A refundable security deposit of $50 is due at initial pickup. Weekly payment is due by 5:00 PM, or a $50 late fee will apply.
+                      The term begins at vehicle pickup and continues until the vehicle is returned to Owner and all Agreement terms have been completed by both Parties. If Client returns the rental vehicle before the rental week is complete, Client remains responsible for the full weekly payment. A refundable security deposit of $100 is due at initial pickup. Weekly payment is due by 5:00 PM, or a $50 late fee will apply.
                     </p>
                   </div>
 
@@ -1122,7 +1122,7 @@ const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
                           <strong>Weekly Rate:</strong>{" "}
                           {selectedRatePrice ? `$${selectedRatePrice} per week` : "To be selected"}
                         </li>
-                        <li><strong>Security Deposit:</strong> $50</li>
+                        <li><strong>Security Deposit:</strong> $100</li>
                         <li><strong>Delivery Fee:</strong> ${selectedVehicle.deliveryFee}</li>
                       </ul>
                     )}
@@ -1143,7 +1143,7 @@ const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
 
                   <div className="border-t border-border pt-4">
                     <h4 className="font-semibold text-foreground mb-2">3. DEPOSIT</h4>
-                    <p>A deposit fee of $50 is required at the initial meeting for the rental vehicle. This deposit is fully refundable provided that:</p>
+                    <p>A deposit fee of $100 is required at the initial meeting for the rental vehicle. This deposit is fully refundable provided that:</p>
                     <ul className="list-disc pl-6 space-y-1 mt-2">
                       <li>Vehicle is returned in the same condition in which it was released.</li>
                       <li>No smoke or odor is present in the vehicle.</li>
@@ -1269,7 +1269,7 @@ const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
 
                   <div className="border-t border-border pt-4">
                     <h4 className="font-semibold text-foreground mb-2">14. SECURITY DEPOSIT</h4>
-                    <p>Renter must provide a security deposit of $50. Owner may place a hold on a credit card instead. The deposit may be used toward:</p>
+                    <p>Renter must provide a security deposit of $100. Owner may place a hold on a credit card instead. The deposit may be used toward:</p>
                     <ul className="list-disc pl-6 space-y-1 mt-2 text-muted-foreground">
                       <li>Damage repairs</li>
                       <li>Smoking violations</li>

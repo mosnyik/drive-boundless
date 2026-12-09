@@ -81,7 +81,7 @@ export default function TermsPage() {
               </p>
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
                 <li>
-                  A refundable security deposit of $50 is due at vehicle pickup. The deposit may be
+                  A refundable security deposit of $100 is due at vehicle pickup. The deposit may be
                   forfeited for damage, smoking violations, missed payments, or early termination.
                 </li>
                 <li>Weekly payments are due by 5:00 PM on the agreed payment day.</li>
