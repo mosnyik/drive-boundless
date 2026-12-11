@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Playfair_Display, Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { Toaster } from '@/components/ui/sonner'
+import { MetaPixel } from '@/components/meta-pixel'
 import './globals.css'
 
 const playfair = Playfair_Display({ 
@@ -95,6 +96,7 @@ export default function RootLayout({
         {children}
         <Toaster position="top-center" richColors closeButton />
         {process.env.NODE_ENV === 'production' && <Analytics />}
+        <MetaPixel />
       </body>
     </html>
   )
