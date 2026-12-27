@@ -1,5 +1,22 @@
 import { sanityFetch } from "@/lib/sanity"
-import type { Vehicle } from "@/components/vehicle-fleet"
+
+export interface Vehicle {
+  id: string
+  make: string
+  model: string
+  year: number
+  miles: number
+  color: string
+  pricePerDay: number
+  pricePerWeek: number
+  minRentalDays: number
+  deliveryFee: number
+  pickupTimes: string
+  fuelType: string
+  seats: number
+  image?: string
+  available: boolean
+}
 
 const vehiclesQuery = `*[_type == "vehicle"] | order(coalesce(orderRank, sortOrder, year) desc) {
   "id": _id,
