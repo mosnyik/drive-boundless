@@ -12,7 +12,7 @@ export default async function Home() {
         name: "Drive Boundless Auto Solutions",
         alternateName: "Turchese Solutions LLC",
         url: "https://driveboundless.com",
-        email: "info@turcheseconsulting.com",
+        email: "Info@driveboundless.com",
         telephone: "+14704030704",
         image: "https://driveboundless.com/images/hero-bg.jpg",
         description:

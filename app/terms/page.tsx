@@ -208,10 +208,10 @@ export default function TermsPage() {
                 <p>
                   Email:{" "}
                   <a
-                    href="mailto:info@turcheseconsulting.com"
+                    href="mailto:Info@driveboundless.com"
                     className="text-accent hover:underline"
                   >
-                    info@turcheseconsulting.com
+                    Info@driveboundless.com
                   </a>
                 </p>
                 <p>Phone: +1 929-213-5106</p>

@@ -174,10 +174,10 @@ export default function PrivacyPage() {
               <p className="text-muted-foreground mt-4">
                 To exercise these rights, contact us at{" "}
                 <a
-                  href="mailto:info@turcheseconsulting.com"
+                  href="mailto:Info@driveboundless.com"
                   className="text-accent hover:underline"
                 >
-                  info@turcheseconsulting.com
+                  Info@driveboundless.com
                 </a>
                 . We will respond within a reasonable time and in accordance with applicable law.
               </p>
@@ -213,10 +213,10 @@ export default function PrivacyPage() {
                 <p>
                   Email:{" "}
                   <a
-                    href="mailto:info@turcheseconsulting.com"
+                    href="mailto:Info@driveboundless.com"
                     className="text-accent hover:underline"
                   >
-                    info@turcheseconsulting.com
+                    Info@driveboundless.com
                   </a>
                 </p>
                 <p>Phone: +1 929-213-5106</p>

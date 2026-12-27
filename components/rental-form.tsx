@@ -1057,7 +1057,7 @@ const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
                     <h3 className="font-bold text-lg text-foreground">GEORGIA MOTOR VEHICLE RENTAL AGREEMENT</h3>
                     <div className="text-muted-foreground mt-2 space-y-1">
                       <p>Operated by Turchese Solutions LLC</p>
-                      <p>Email: info@turcheseconsulting.com</p>
+                      <p>Email: Info@driveboundless.com</p>
                       <p>Phone: +1 929-213-5106</p>
                     </div>
                     <p className="text-muted-foreground mt-2">This Motor Vehicle Rental Agreement (&quot;Agreement&quot;) is entered into between:</p>
@@ -1070,7 +1070,7 @@ const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
                       <p>Turchese Solutions LLC d/b/a Boundless Auto Solutions</p>
                       <p>Address: To be communicated via text or email</p>
                       <p>Phone: +1 929-213-5106</p>
-                      <p>info@turcheseconsulting.com</p>
+                      <p>Info@driveboundless.com</p>
                       <p className="text-xs text-muted-foreground">(&quot;Owner&quot; or &quot;Company&quot;)</p>
                     </div>
                     <div className="space-y-2">

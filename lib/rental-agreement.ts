@@ -75,7 +75,7 @@ const DEFAULT_COMPANY: RentalAgreementCompany = {
   dbaName: "Boundless Auto Solutions",
   address: "To be communicated via text or email",
   phone: "+1 470-458-3491",
-  email: "info@turcheseconsulting.com",
+  email: "Info@driveboundless.com",
 };
 
 function escapeHtml(value: string) {
