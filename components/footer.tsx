@@ -41,7 +41,7 @@ export function Footer() {
           <div>
             <h4 className="font-medium mb-4">Contact</h4>
             <ul className="space-y-3 text-primary-foreground/70">
-              <li>info@turcheseconsulting.com</li>
+              <li>Info@driveboundless.com</li>
               <li>(470) 458-3491</li>
               <li>
                 267 Langley Drive
