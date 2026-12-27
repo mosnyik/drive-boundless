@@ -1,12 +1,9 @@
-"use client";
-
-import { useState } from "react";
 import Image from "next/image";
-import { toast } from "sonner";
+import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Fuel, Users, Gauge, X } from "lucide-react";
+import { Fuel, Users, Gauge } from "lucide-react";
 
 export interface Vehicle {
   id: string;
@@ -28,7 +25,6 @@ export interface Vehicle {
 
 interface VehicleFleetProps {
   vehicles: Vehicle[];
-  onSelectVehicle?: (vehicle: Vehicle | null) => void;
 }
 
 function formatMileage(miles: number) {
@@ -39,33 +35,7 @@ function formatMileage(miles: number) {
   return `${Math.round(miles / 1000).toLocaleString()}k mi`;
 }
 
-export function VehicleFleet({ vehicles, onSelectVehicle }: VehicleFleetProps) {
-  const [selectedId, setSelectedId] = useState<string | null>(null);
-
-  const handleSelect = (vehicle: Vehicle) => {
-    if (!vehicle.available) {
-      toast.error("Vehicle unavailable", {
-        description: `${vehicle.year} ${vehicle.make} ${vehicle.model} is not currently available for rental.`,
-      });
-      return;
-    }
-
-    if (selectedId === vehicle.id) {
-      setSelectedId(null);
-      onSelectVehicle?.(null);
-      toast.info("Vehicle unselected", {
-        description: `${vehicle.year} ${vehicle.make} ${vehicle.model} removed from your rental request.`,
-      });
-      return;
-    }
-
-    setSelectedId(vehicle.id);
-    onSelectVehicle?.(vehicle);
-    toast.success("Vehicle selected", {
-      description: `${vehicle.year} ${vehicle.make} ${vehicle.model} - $${vehicle.pricePerWeek}/week`,
-    });
-  };
-
+export function VehicleFleet({ vehicles }: VehicleFleetProps) {
   return (
     <section id="vehicles" className="py-24 lg:py-32 bg-secondary">
       <div className="max-w-7xl mx-auto px-6">
@@ -98,10 +68,9 @@ export function VehicleFleet({ vehicles, onSelectVehicle }: VehicleFleetProps) {
                 aria-disabled={!vehicle.available}
                 className={`group transition-all duration-300 ${
                   vehicle.available
-                    ? `cursor-pointer hover:shadow-lg ${selectedId === vehicle.id ? "ring-2 ring-accent" : ""}`
+                    ? "hover:shadow-lg"
                     : "cursor-not-allowed opacity-60 grayscale-35"
                 }`}
-                onClick={() => handleSelect(vehicle)}
               >
                 <CardHeader className="pb-3">
                   <div className="flex items-start justify-between">
@@ -210,30 +179,15 @@ export function VehicleFleet({ vehicles, onSelectVehicle }: VehicleFleetProps) {
                       <p className="text-xs text-muted-foreground">per week</p>
                     </div>
 
-                    <Button
-                      size="sm"
-                      disabled={!vehicle.available}
-                      className={
-                        selectedId === vehicle.id
-                          ? "bg-accent hover:bg-accent/90"
-                          : ""
-                      }
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        handleSelect(vehicle);
-                      }}
-                    >
-                      {!vehicle.available ? (
-                        "Unavailable"
-                      ) : selectedId === vehicle.id ? (
-                        <>
-                          <X className="h-4 w-4 mr-1" />
-                          Unselect
-                        </>
-                      ) : (
-                        "Select"
-                      )}
-                    </Button>
+                    {vehicle.available ? (
+                      <Button asChild size="sm">
+                        <Link href="#rent">Book Now</Link>
+                      </Button>
+                    ) : (
+                      <Button size="sm" disabled>
+                        Unavailable
+                      </Button>
+                    )}
                   </div>
                 </CardContent>
               </Card>
