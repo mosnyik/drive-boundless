@@ -44,11 +44,11 @@ export function Footer() {
               <li>Info@driveboundless.com</li>
               <li>(470) 458-3491</li>
               <li>
-                267 Langley Drive
+                1254 Beaver Ruin Road
                 <br />
-                Suite 1438
+                Suite 311
                 <br />
-                Lawrenceville, GA 30046
+                Norcross, GA 30093
               </li>
             </ul>
           </div>

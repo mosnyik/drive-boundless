@@ -203,8 +203,8 @@ export default function TermsPage() {
               <h2 className="font-serif text-2xl font-medium mb-4">12. Contact Us</h2>
               <address className="not-italic text-muted-foreground space-y-1">
                 <p>Turchese Solutions LLC d/b/a Drive Boundless Auto Solutions</p>
-                <p>267 Langley Drive, Suite 1438</p>
-                <p>Lawrenceville, GA 30046</p>
+                <p>1254 Beaver Ruin Road, Suite 311</p>
+                <p>Norcross, GA 30093</p>
                 <p>
                   Email:{" "}
                   <a
