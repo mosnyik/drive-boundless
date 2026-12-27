@@ -54,18 +54,10 @@ export function Hero() {
             variant="secondary"
             className="text-base px-8 py-6"
           >
-            <Link href="#vehicles">
-              View Fleet
+            <Link href="#rent">
+              Book Now
               <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
-          </Button>
-          <Button
-            asChild
-            size="lg"
-            variant="outline"
-            className="text-base px-8 py-6 border-primary-foreground/20 text-primary hover:bg-primary-foreground/10 hover:text-primary-foreground"
-          >
-            <Link href="#rent">Book Now</Link>
           </Button>
         </div>
       </div>

@@ -11,7 +11,6 @@ export function Header() {
 
   const navItems = [
     { href: "#about", label: "About" },
-    { href: "#vehicles", label: "Vehicles" },
     { href: "#rent", label: "Rent Now" },
   ]
 

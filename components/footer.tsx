@@ -29,14 +29,6 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="#vehicles"
-                  className="hover:text-primary-foreground transition-colors"
-                >
-                  Our Fleet
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="#rent"
                   className="hover:text-primary-foreground transition-colors"
                 >

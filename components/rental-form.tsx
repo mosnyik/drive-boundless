@@ -12,7 +12,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 import { Upload, FileText, Check, Calendar, User, Car, Shield, Plus, X, Clock } from "lucide-react"
-import type { Vehicle } from "./vehicle-fleet"
+import type { Vehicle } from "@/lib/vehicles"
 
 const submittedMessage = "our team is reviewing your application and will get back to you shortly"
 type RentalRate = "week"
