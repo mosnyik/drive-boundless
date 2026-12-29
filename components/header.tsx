@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
@@ -15,10 +16,17 @@ export function Header() {
   ]
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border">
+      <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
-          <span className="font-serif text-xl sm:text-2xl font-semibold tracking-tight">Drive Boundless</span>
+          <Image
+            src="/images/logo.svg"
+            alt="Drive Boundless Auto Rentals"
+            width={301}
+            height={104}
+            className="h-12 sm:h-14 w-auto"
+            priority
+          />
         </Link>
 
         {/* Desktop Nav */}
@@ -32,7 +40,7 @@ export function Header() {
               {item.label}
             </Link>
           ))}
-          <Button asChild>
+          <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
             <Link href="#rent">Book Now</Link>
           </Button>
         </nav>
@@ -57,7 +65,7 @@ export function Header() {
                   {item.label}
                 </Link>
               ))}
-              <Button asChild className="mt-4">
+              <Button asChild className="mt-4 bg-accent text-accent-foreground hover:bg-accent/90">
                 <Link href="#rent" onClick={() => setOpen(false)}>Book Now</Link>
               </Button>
             </nav>

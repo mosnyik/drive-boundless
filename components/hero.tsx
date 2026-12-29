@@ -51,8 +51,7 @@ export function Hero() {
           <Button
             asChild
             size="lg"
-            variant="secondary"
-            className="text-base px-8 py-6"
+            className="text-base px-8 py-6 bg-accent text-accent-foreground hover:bg-accent/90"
           >
             <Link href="#rent">
               Book Now

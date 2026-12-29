@@ -1,3 +1,4 @@
+import Image from "next/image"
 import Link from "next/link"
 
 export function Footer() {
@@ -6,8 +7,14 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="md:col-span-2">
-            <Link href="/" className="font-serif text-2xl font-semibold">
-              Drive Boundless
+            <Link href="/" className="inline-block">
+              <Image
+                src="/images/logo-light.svg"
+                alt="Drive Boundless Auto Rentals"
+                width={301}
+                height={104}
+                className="h-20 w-auto"
+              />
             </Link>
             <p className="mt-4 text-primary-foreground/70 max-w-md leading-relaxed">
               Drive Boundless Auto Solutions - affordable economy car rentals
@@ -44,11 +51,11 @@ export function Footer() {
               <li>Info@driveboundless.com</li>
               <li>(470) 458-3491</li>
               <li>
-                267 Langley Drive
+                1254 Beaver Ruin Road
                 <br />
-                Suite 1438
+                Suite 311
                 <br />
-                Lawrenceville, GA 30046
+                Norcross, GA 30093
               </li>
             </ul>
           </div>

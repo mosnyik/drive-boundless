@@ -19,10 +19,10 @@ export default async function Home() {
           "Affordable economy car rentals serving Lawrenceville, Gwinnett County, and metro Atlanta.",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "267 Langley Drive, Suite 1438",
-          addressLocality: "Lawrenceville",
+          streetAddress: "1254 Beaver Ruin Road, Suite 311",
+          addressLocality: "Norcross",
           addressRegion: "GA",
-          postalCode: "30046",
+          postalCode: "30093",
           addressCountry: "US",
         },
         areaServed: [
